@@ -1,0 +1,21 @@
+Ship_Date,Carrier,Origin_Port,Destination_Port,Container_ID,Weight_Kg,Value_USD,Delay_Hours,Cargo_Type,Inspection_Passed
+2025-08-01,Maersk,Shanghai,Rotterdam,CONT_A1,24500,125000,12,Standard,Yes
+2025-08-01,CMA_CGM,Singapore,Los Angeles,CONT_B2,18200,850000,0,Fragile,Yes
+2025-08-01,MSC,Hamburg,New York,CONT_C3,22000,45000,48,Standard,No
+2025-08-02,Maersk,Ningbo,Long Beach,CONT_D4,26000,210000,5,Standard,Yes
+2025-08-02,Hapag_Lloyd,Busan,Antwerp,CONT_E5,15400,95000,2,Perishable,Yes
+2025-08-02,Maersk,Shanghai,Rotterdam,CONT_F6,23800,115000,0,Standard,Yes
+2025-08-03,MSC,Tanjung_Pelepas,Savannah,CONT_G7,21500,52000,72,Standard,No
+2025-08-03,CMA_CGM,Shenzhen,Oakland,CONT_H8,19800,920000,1,Fragile,Yes
+2025-08-03,Maersk,Colombo,Felixstowe,CONT_I9,25200,180000,0,Standard,Yes
+2025-08-04,MSC,Jebel_Ali,Genoa,CONT_J1,22400,65000,120,Standard,No
+2025-08-04,Hapag_Lloyd,Tokyo,Vancouver,CONT_K2,14200,125000,0,Perishable,Yes
+2025-08-04,CMA_CGM,Ho_Chi_Minh,Barcelona,CONT_L3,20500,320000,8,Fragile,Yes
+2025-08-05,Maersk,Shanghai,Rotterdam,CONT_M4,24100,130000,4,Standard,Yes
+2025-08-05,MSC,Piraeus,Montreal,CONT_N5,21800,48000,12,Standard,Yes
+2025-08-05,Hapag_Lloyd,Klang,Le_Havre,CONT_O6,16100,88000,0,Perishable,Yes
+2025-08-06,Maersk,Ningbo,Long Beach,CONT_P7,25900,205000,24,Standard,No
+2025-08-06,CMA_CGM,Singapore,Los Angeles,CONT_Q8,18500,880000,0,Fragile,Yes
+2025-08-06,MSC,Hamburg,New York,CONT_R9,22100,42000,6,Standard,Yes
+2025-08-07,Maersk,Shanghai,Rotterdam,CONT_S1,24800,128000,0,Standard,Yes
+2025-08-07,MSC,Tanjung_Pelepas,Savannah,CONT_T2,21300,55000,15,Standard,Yes

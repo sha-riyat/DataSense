@@ -1,0 +1,21 @@
+Customer_ID,Age,Contract_Type,Monthly_Charges,Total_Charges,Tenure_Months,Tech_Support,Internet_Service,Churn_Risk_Score,Last_Contact_Days
+CUST_1001,34,Month-to-month,65.5,1240.2,12,No,Fiber optic,0.85,5
+CUST_1002,45,One year,45.0,2450.0,36,Yes,DSL,0.12,45
+CUST_1003,23,Month-to-month,85.2,450.5,4,No,Fiber optic,0.92,2
+CUST_1004,56,Two year,95.5,6800.0,72,Yes,Fiber optic,0.05,120
+CUST_1005,39,Month-to-month,50.1,650.4,8,No,DSL,0.65,15
+CUST_1006,29,One year,70.2,1500.5,24,Yes,Fiber optic,0.25,30
+CUST_1007,62,Two year,30.0,2100.2,60,Yes,No,0.08,90
+CUST_1008,41,Month-to-month,110.5,2300.5,18,No,Fiber optic,0.78,8
+CUST_1009,33,Month-to-month,40.2,120.5,2,No,DSL,0.95,1
+CUST_1010,48,One year,55.4,3200.0,48,Yes,DSL,0.15,60
+CUST_1011,27,Month-to-month,75.1,150.2,2,No,Fiber optic,0.88,4
+CUST_1012,52,Two year,105.2,5500.4,54,Yes,Fiber optic,0.10,75
+CUST_1013,36,Month-to-month,60.5,720.1,10,No,DSL,0.55,20
+CUST_1014,44,One year,80.4,1800.2,22,Yes,Fiber optic,0.30,35
+CUST_1015,59,Two year,25.5,1400.0,66,Yes,No,0.05,110
+CUST_1016,31,Month-to-month,115.8,1200.4,14,No,Fiber optic,0.82,10
+CUST_1017,25,Month-to-month,45.2,90.5,2,No,DSL,0.90,3
+CUST_1018,49,One year,65.2,3500.1,42,Yes,DSL,0.18,50
+CUST_1019,30,Month-to-month,88.4,250.2,3,No,Fiber optic,0.94,2
+CUST_1020,55,Two year,100.1,7200.5,70,Yes,Fiber optic,0.04,130
